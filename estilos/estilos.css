@@ -1,0 +1,25 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+header {
+    width: 100dvw;
+    height: 10dvh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 4rem;
+    background-color: rgb(4, 63, 172);
+}
+
+header h1 {
+    color: white;
+}
+
+header h2 {
+    color: white;    
+}
