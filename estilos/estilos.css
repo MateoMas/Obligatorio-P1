@@ -3,6 +3,14 @@
     padding: 0;
     box-sizing: border-box;
     font-family: sans-serif;
+    overflow-x: hidden;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
 }
 
 header {
@@ -22,4 +30,103 @@ header h1 {
 
 header h2 {
     color: white;    
+}
+
+section {
+    width: 95dvw;
+    height: fit-content;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    margin: 1rem;
+    padding: 1rem;
+    border-radius: 10px;
+    border: 5px solid black;
+}
+
+.altaInfluencers {
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.altaInfluencers button {
+    width: 10rem;
+    height: 2rem;
+    border-radius: 5px;
+    border: none;
+    background-color: rgb(4, 63, 172);
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.altaInfluencers button:hover {
+    background-color: rgb(0, 0, 0);
+}
+
+.datosAgregarInfluencers {
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.datosAgregarInfluencers form {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+}
+
+input {
+    width: 90%;
+    height: 1.5rem;
+    font-size: large;
+    padding: 0.8rem;
+}
+
+form label {
+    font-size: 1.3rem;
+}
+
+.datosAgregarInfluencers form div {
+    width: 60%;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    align-items: center;
+    gap: 2rem;
+}
+
+.datosAgregarInfluencers form button {
+    width: 100%;
+    height: 1.5rem;
+    border-radius: 5px;
+    border: none;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;   
+}
+
+.botonAgregar {
+    background-color: rgb(1, 179, 1);
+}
+
+.botonCancelar {
+    background-color: rgb(224, 7, 7);
+}
+
+.datosAgregarInfluencers form button:hover {
+    background-color: black;
 }
