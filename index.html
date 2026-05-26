@@ -6,40 +6,40 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sistema de gestión</title>
     <link rel="stylesheet" href="estilos/estilos.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="icon" href="recursos/img/verifiedIcono.png">
 </head>
 
 <body>
 
     <header>
-        <h1>Sistema de gestión</h1>
-        <h2>Mateo Más - Luca Piacenza</h2>
+        <h2>Sistema de gestión</h2>
+        <h3>(Más Lukinskas - Piacenza)</h3>
     </header>
 
-    <section class="manejoInfluencers">
-        <h1>Manejo de influencers</h1>
-        <article class="altaInfluencers">
-            <h2>Alta de influencers</h2>
+    <section>
+        <h3>Manejo de influencers</h3>
+        <article class="alta">
+            <h4>Alta de influencers</h4>
             <button>Agregar influencer</button>
         </article>
-        <article class="datosAgregarInfluencers">
-            <h3> Datos del influencer a agregar </h3>
-            <form action="submit" class="formularioInfluencers">
+        <article class="datosAgregar">
+            <h4> Datos del influencer a agregar </h4>
+            <h5>Influencer:</h5>
+            <form action="submit" class="formulario">
                 <label for="nombre">Nombre</label>
-                <input placeholder="Ingrese nombre de influencer..." type="text" name="nombre" id="nombre" required>
+                <input type="text" name="nombre" id="nombre" required>
                 <label for="mail">Mail</label>
-                <input placeholder="Ingrese mail de influencer..." type="email" id="mail" required>
+                <input type="email" id="mail" required>
                 <label for="comision">% Comisión</label>
-                <input placeholder="Ingrese porcentaje de comisión de influencer..." max="100" min="0" type="number" name="comision" id="comision" required>
+                <input max="100" min="0" type="number" name="comision" id="comision" required>
                 <div>
                     <button type="button" class="botonCancelar">Cancelar</button>
                     <button type="submit" class="botonAgregar">Agregar</button>
                 </div>
             </form>
         </article>
-        <article class="tablaInfluencers">
-            <h3>Tabla de influencers</h3>
+        <article class="tabla">
+            <h4>Tabla de influencers</h4>
             <table>
                 <thead>
                     <tr>
@@ -53,32 +53,167 @@
                 </thead>
                 <tbody>
                     <tr>
-                        <td>Martin</td>
-                        <td>martin77@gmail.com</td>
+                        <td>Ana Pérez</td>
+                        <td>ana.perez@email.com</td>
+                        <td>20%</td>
+                        <td>$600</td>
+                        <td>🔥🟢</td>
+                        <td><button>Ventas</button></td>
+                    </tr>
+                    <tr>
+                        <td>Juan Gómez</td>
+                        <td>juan.gomez@email.com</td>
                         <td>10%</td>
-                        <td>$1200</td>
-                        <td><i class="fa-solid fa-fire" style="color: rgb(255, 77, 0);"></i></td>
+                        <td>$30</td>
+                        <td></td>
                         <td><button>Ventas</button></td>
                     </tr>
                     <tr>
-                        <td>Pedro</td>
-                        <td>pedritoyt@gmail.com</td>
-                        <td>90%</td>
+                        <td>Lucía Martínez</td>
+                        <td>lucia.martinez@email.com</td>
+                        <td>95%</td>
                         <td>$0</td>
-                        <td><i class="fa-solid fa-cube" style="color: rgb(116, 192, 252);"></i></td>
-                        <td><button>Ventas</button></td>
-                    </tr>
-                    <tr>
-                        <td>Juan</td>
-                        <td>juan67@gmail.com</td>
-                        <td>40%</td>
-                        <td>$1500</td>
-                        <td><i class="fa-solid fa-fire" style="color: rgb(255, 77, 0);"></i><i
-                                class="fa-solid fa-circle" style="color: rgb(16, 147, 0);"></i></td>
+                        <td>🧊</td>
                         <td><button>Ventas</button></td>
                     </tr>
                 </tbody>
             </table>
+            <p>Información: 🔥 Top comisión. (Cobra más $)
+                🧊 Cero ventas. 🟢 Venta más cara. (mayor monto en una
+                sola venta)
+            </p>
+        </article>
+    </section>
+
+    <section>
+        <h3>Manejo de artículos</h3>
+        <article class="alta">
+            <h4>Alta de artículos</h2>
+                <button>Agregar artículo</button>
+        </article>
+        <article class="datosAgregar">
+            <h4> Datos del artículo a agregar </h4>
+            <form action="submit" class="formulario">
+                <label for="codigo">Código</label>
+                <input type="text" name="codigo" id="codigo" required>
+                <label for="descripcion">Descripción</label>
+                <input type="text" name="descripcion" id="descripcion" required>
+                <label for="precio">Precio</label>
+                <input type="number" name="precio" id="precio1" required>
+                <div>
+                    <button type="button" class="botonCancelar">Cancelar</button>
+                    <button type="submit" class="botonAgregar">Agregar</button>
+                </div>
+            </form>
+        </article>
+        <article class="tabla">
+            <h4>Tabla de artículos</h4>
+            <table>
+                <thead>
+                    <tr>
+                        <th><button> Código ⇅ </button></th>
+                        <th>Descripción</th>
+                        <th>precio1</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>A001 ⭐</td>
+                        <td>Remera algodón básica</td>
+                        <td>$1000</td>
+                    </tr>
+                    <tr>
+                        <td>A002</td>
+                        <td>Zapatillas deportivas</td>
+                        <td>$300</td>
+                    </tr>
+                    <tr>
+                        <td>A003</td>
+                        <td>Gorra ajustable</td>
+                        <td>$300</td>
+                    </tr>
+                </tbody>
+            </table>
+            </tbody>
+            </table>
+            <p>Información: ⭐ Artículo más vendido.
+                (Mayor cantidad de unidades vendidas)</p>
+        </article>
+    </section>
+
+    <section>
+        <h3 id="manejoTexto">Manejo de ventas</h3>
+        <article class="alta">
+            <h4>Alta de ventas</h4>
+            <button>Agregar venta</button>
+        </article>
+        <article class="datosAgregar">
+            <h4> Datos de la venta a agregar </h4>
+            <form action="submit" class="formulario">
+                <p class="pVenta">Nro. 3</p>
+                <label class="labelVenta" for="articulo">Artículo</label>
+                <select name="articulo" id="articulo" required>
+                    <option value=""></option>
+                    <option value="A001">Remera algodón básica</option>
+                    <option value="A002">Zapatillas deportivas</option>
+                    <option value="A003">Gorra ajustable</option>
+                </select>
+                <label class="labelVenta" for="influencer">Influencer</label>
+                <select name="influencer" id="influencer" required>
+                    <option value=""></option>
+                    <option value="I001">Juan Pérez</option>
+                    <option value="I002">María García</option>
+                    <option value="I003">Carlos López</option>
+                </select>
+                <label class="labelVenta" for="cantidad">Cantidad</label>
+                <input class="inputNum" type="number" name="cantidad" id="cantidad" min="1" required>
+                <label class="labelVenta" for="medio">Medio de difusión</label>
+                <select name="medio" id="medio" required>
+                    <option value=""></option>
+                    <option value="instagram">1- Instagram</option>
+                    <option value="youtube">2- Youtube</option>
+                </select>
+                <div>
+                    <button type="button" class="botonCancelar">Cancelar</button>
+                    <button type="submit" class="botonAgregar">Agregar</button>
+                </div>
+            </form>
+        </article>
+        <article class="tabla">
+            <h4>Tabla de ventas (ordenada por número de ventas)</h4>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nro. de venta</th>
+                        <th>Código de artículo</th>
+                        <th>Nombre de influencer</th>
+                        <th>Cantidad</th>
+                        <th>Medio</th>
+                        <th>Acción</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>A001</td>
+                        <td>Ana Pérez</td>
+                        <td>3</td>
+                        <td>1-Instagram</td>
+                        <td><button>❌</button></td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>A002</td>
+                        <td>Juan Gomez</td>
+                        <td>1</td>
+                        <td>2- Youtube</td>
+                        <td><button>❌</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </article>
+        <article>
+            <h4>Gráfico de burbujas:</h4>
         </article>
     </section>
 
